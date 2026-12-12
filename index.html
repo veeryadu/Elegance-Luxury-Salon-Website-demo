@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elegance Luxury Salon | Etah</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--accent:#a5b99a;
+--dark:#18372e;
+--cream:#f7f4ed;
+--gold:#c7a66a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--dark);font-family:Poppins,sans-serif;overflow-x:hidden}
+header{
+position:sticky;top:0;z-index:100;
+height:78px;padding:0 6%;
+display:flex;align-items:center;justify-content:space-between;
+background:#f7f4edf2;backdrop-filter:blur(15px);
+border-bottom:1px solid #dcd8ca;
+}
+.logo{font:24px 'Playfair Display';letter-spacing:2px}
+.logo span{display:block;font:9px Poppins;letter-spacing:5px;text-align:center}
+nav{display:flex;gap:25px}
+nav a{text-decoration:none;color:var(--dark);font-size:11px;letter-spacing:1px}
+.admin{background:var(--dark);color:white;padding:11px 19px;border:0;cursor:pointer}
+.hero{
+min-height:690px;position:relative;display:grid;
+grid-template-columns:1fr 1fr;align-items:center;
+padding:65px 8%;gap:30px;overflow:hidden;
+}
+.hero:before{
+content:"";position:absolute;width:500px;height:500px;
+border-radius:50%;background:#dfe7d7;right:-100px;top:70px;z-index:0;
+}
+.hero-text{position:relative;z-index:2}
+.eyebrow{font-size:11px;letter-spacing:5px;color:#9a7950;margin-bottom:25px}
+.hero h1{
+font:clamp(48px,6vw,80px) 'Playfair Display';
+line-height:1.08;letter-spacing:-2px;
+}
+.hero h1 em{color:#879d7c}
+.hero p{max-width:440px;line-height:2;color:#6d786c;font-size:13px;margin-top:25px}
+.btn{
+display:inline-block;background:var(--dark);color:white;
+padding:16px 28px;text-decoration:none;font-size:11px;
+letter-spacing:2px;margin-top:28px;transition:.3s;
+}
+.btn:hover{background:var(--gold);transform:translateY(-4px)}
+.hero-visual{height:520px;position:relative;z-index:2;perspective:1000px}
+.hero-photo{
+position:absolute;width:65%;height:75%;top:10%;left:17%;
+border:10px solid white;box-shadow:0 25px 55px #243b302d;
+overflow:hidden;border-radius:160px 160px 12px 12px;
+transition:1s;animation:float 5s ease-in-out infinite;
+}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo.secondary{
+width:42%;height:47%;top:48%;left:0;
+border-radius:100px 10px 100px 10px;
+animation:float 6s ease-in-out infinite reverse;
+}
+.hero-photo.third{
+width:37%;height:39%;top:0;left:65%;
+border-radius:10px 100px 10px 100px;
+animation:float 7s ease-in-out infinite;
+}
+@keyframes float{
+0%,100%{transform:translateY(0) rotateY(-5deg)}
+50%{transform:translateY(-18px) rotateY(5deg)}
+}
+.hero-label{
+position:absolute;bottom:10px;right:5px;
+background:white;padding:18px 23px;
+font:italic 20px 'Playfair Display';
+box-shadow:0 10px 30px #0001;
+}
+.marquee{background:var(--dark);color:white;padding:18px;overflow:hidden;white-space:nowrap}
+.marquee div{display:inline-block;animation:move 25s linear infinite;font:italic 22px 'Playfair Display';letter-spacing:4px}
+@keyframes move{to{transform:translateX(-50%)}}
+section{padding:95px 8%}
+.heading{text-align:center;margin-bottom:55px}
+.heading small{letter-spacing:5px;color:#9b815b;font-size:10px}
+.heading h2{font:clamp(35px,5vw,55px) 'Playfair Display';margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-img{height:490px;position:relative}
+.about-img img{width:85%;height:100%;object-fit:cover;border-radius:150px 150px 5px 5px}
+.about-img:after{
+content:"";position:absolute;border:1px solid var(--gold);
+width:85%;height:100%;left:20px;top:20px;z-index:-1;
+border-radius:150px 150px 5px 5px;
+}
+.about h2{font:48px 'Playfair Display';margin-bottom:20px}
+.about p{font-size:13px;color:#748075;line-height:2.2}
+.about .signature{font:italic 28px 'Playfair Display';margin-top:25px;color:#9b815b}
+.services{background:#e9eee5}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service-card{
+background:#fff;padding:32px 25px;
+border-radius:3px;transition:.4s;
+border-bottom:3px solid transparent;
+}
+.service-card:hover{transform:translateY(-12px);border-color:var(--gold);box-shadow:0 20px 35px #18372e17}
+.service-card .number{font:italic 30px 'Playfair Display';color:#a5b99a}
+.service-card h3{font:24px 'Playfair Display';margin:18px 0 12px}
+.service-card p{font-size:12px;color:#849085;line-height:2}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.gallery-item{height:290px;overflow:hidden;position:relative;cursor:pointer}
+.gallery-item:nth-child(3n+2){margin-top:35px}
+.gallery-item img{height:100%;width:100%;object-fit:cover;transition:.7s}
+.gallery-item:hover img{transform:scale(1.12) rotate(2deg)}
+.gallery-item span{
+position:absolute;bottom:12px;left:12px;background:white;
+padding:8px 12px;font:italic 15px 'Playfair Display';
+}
+.banner{
+background:var(--dark);color:white;text-align:center;
+padding:85px 20px;
+}
+.banner h2{font:clamp(35px,5vw,60px) 'Playfair Display';color:#e6d3ad}
+.banner p{font-size:13px;color:#cbd6cc;margin-top:20px;line-height:2}
+.banner .btn{background:var(--gold);color:#18372e}
+.contact{text-align:center}
+.contact h2{font:50px 'Playfair Display';margin-bottom:20px}
+.contact p{font-size:13px;line-height:2;color:#778177}
+.map{
+display:inline-block;padding:14px 25px;border:1px solid var(--dark);
+color:var(--dark);text-decoration:none;margin-top:25px;font-size:11px;
+}
+footer{background:#10271f;color:#cbd6cc;padding:35px 6%;text-align:center;font-size:11px;line-height:2}
+footer strong{color:#e6d3ad;font:23px 'Playfair Display'}
+.float{
+position:fixed;right:15px;bottom:20px;z-index:90;
+display:flex;flex-direction:column;gap:10px
+}
+.float a{background:#188b54;color:white;padding:12px 18px;border-radius:30px;text-decoration:none;font-size:11px}
+.float a.call{background:#a17a45}
+.lightbox{
+display:none;position:fixed;inset:0;background:#07150ff2;
+z-index:500;align-items:center;justify-content:center;
+}
+.lightbox img{max-width:88%;max-height:82vh;object-fit:contain}
+.lightbox button{position:absolute;color:white;background:none;border:0;font-size:40px;cursor:pointer}
+.close{right:25px;top:10px}.prev{left:20px}.next{right:20px}
+.admin-modal{display:none;position:fixed;inset:0;background:#000b;z-index:1000;align-items:center;justify-content:center;padding:12px}
+.admin-box{background:#f7f4ed;width:100%;max-width:700px;max-height:90vh;overflow:auto;padding:28px;position:relative}
+.admin-box h2{font:32px 'Playfair Display';margin-bottom:15px}
+.admin-box input,.admin-box textarea{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #bbb;background:white;font:13px Poppins}
+.admin-box label{font-size:12px;font-weight:600}
+.admin-box button{padding:11px 16px;background:var(--dark);color:white;border:0;margin:4px;cursor:pointer}
+.admin-box .save{background:var(--gold);color:#18372e}
+.admin-close{position:absolute;right:18px;top:10px;font-size:27px;cursor:pointer}
+.admin-section{border-top:1px solid #ccc;padding-top:18px;margin-top:20px}
+.admin-item{background:white;padding:10px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;font-size:12px;gap:10px}
+#dashboard{display:none}
+@media(max-width:750px){
+header{height:70px;padding:0 4%}.logo{font-size:19px}nav{display:none}
+.hero{grid-template-columns:1fr;padding:65px 7%;gap:5px}
+.hero-visual{height:400px}.hero-photo{height:80%;width:65%;left:18%}
+.hero-photo.secondary{height:45%;width:42%}
+.hero-photo.third{height:40%;width:37%}
+section{padding:65px 7%}
+.about{grid-template-columns:1fr;gap:50px}
+.about-img{height:390px}
+.service-grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr;gap:10px}
+.gallery-item{height:220px}
+.gallery-item:nth-child(3n+2){margin-top:20px}
+}
+@media(max-width:430px){
+.service-grid{grid-template-columns:1fr}
+.hero h1{font-size:51px}
+.about h2{font-size:39px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ELEGANCE<span>LUXURY SALON</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+<button class="admin" onclick="openAdmin()">ADMIN</button>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-text">
+<div class="eyebrow">A NEW EXPRESSION OF BEAUTY</div>
+<h1>Elegance Is<br>Always <em>In Style.</em></h1>
+<p>Discover a world of beauty, sophistication and confidence. Experience the luxury of looking and feeling your absolute best.</p>
+<a class="btn" href="#services">EXPLORE OUR WORLD →</a>
+</div>
+<div class="hero-visual">
+<div class="hero-photo"><img id="heroMain" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900"></div>
+<div class="hero-photo secondary"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700"></div>
+<div class="hero-photo third"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700"></div>
+<div class="hero-label">Beauty. Beyond Ordinary.</div>
+</div>
+</div>
+
+<div class="marquee"><div>
+✦ ELEGANCE LUXURY SALON ✦ BEAUTY IS AN ART ✦ YOUR STYLE YOUR STORY ✦ ELEGANCE LUXURY SALON ✦ BEAUTY IS AN ART ✦ YOUR STYLE YOUR STORY ✦
+</div></div>
+
+<section id="about">
+<div class="about">
+<div class="about-img">
+<img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=900" alt="Beauty">
+</div>
+<div>
+<div class="eyebrow">OUR BEAUTY PHILOSOPHY</div>
+<h2>Where Beauty Meets Your Personality.</h2>
+<p id="aboutDisplay">Welcome to Elegance Luxury Salon, Etah. A destination where beauty, elegance and personal style come together. Experience a beautiful transformation with our luxury salon experience.</p>
+<div class="signature">With Love, Elegance.</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="heading"><small>THE EXPERIENCE</small><h2>Beauty Services</h2></div>
+<div class="service-grid" id="serviceGrid"></div>
+</section>
+
+<section id="gallery">
+<div class="heading"><small>BEAUTY IN EVERY DETAIL</small><h2>Our Signature Gallery</h2></div>
+<div class="gallery-grid" id="galleryGrid"></div>
+</section>
+
+<div class="banner">
+<div class="eyebrow">YOUR MOMENT. YOUR BEAUTY.</div>
+<h2>Let Your Beauty Speak.</h2>
+<p>Every detail matters. Discover the elegance that makes you feel special.</p>
+<a class="btn" href="#contact">VISIT OUR SALON</a>
+</div>
+
+<section class="contact" id="contact">
+<div class="eyebrow">FIND YOUR WAY TO BEAUTY</div>
+<h2>Come Visit Us</h2>
+<p><b>Elegance Luxury Salon</b><br>
+एलिगेंस लक्जरी सैलून<br>
+Santosh Nagar Gate No. 3, In Front of Railway Station,<br>
+Dinesh Nagar, Etah, Uttar Pradesh 207001</p>
+<a class="map" href="https://maps.app.goo.gl/rGWmrqR9GYWCE59e9?g_st=aw" target="_blank">OPEN GOOGLE MAPS ↗</a>
+</section>
+
+<footer>
+<strong>ELEGANCE LUXURY SALON</strong><br>
+एलिगेंस लक्जरी सैलून<br>
+Etah, Uttar Pradesh 207001<br>
+© 2026 Elegance. All Rights Reserved.
+</footer>
+
+<div class="float">
+<a id="waButton" href="https://wa.me/919999999999" target="_blank">WHATSAPP BOOKING</a>
+<a id="callButton" class="call" href="tel:+919999999999">CALL NOW</a>
+</div>
+
+<div class="lightbox" id="lightbox">
+<button class="close" onclick="closePhoto()">×</button>
+<button class="prev" onclick="changePhoto(-1)">❮</button>
+<img id="lightImage" alt="Salon gallery">
+<button class="next" onclick="changePhoto(1)">❯</button>
+</div>
+
+<div class="admin-modal" id="adminModal">
+<div class="admin-box">
+<span class="admin-close" onclick="closeAdmin()">×</span>
+<div id="login">
+<h2>Elegance Admin</h2>
+<p>Salon Management Dashboard</p>
+<label>Username</label>
+<input id="username" placeholder="Username">
+<label>Password</label>
+<input id="password" type="password" placeholder="Password">
+<button class="save" onclick="login()">LOGIN</button>
+<p id="error" style="color:red;font-size:12px"></p>
+<p style="font-size:11px">Demo Username: admin | Password: 1234</p>
+</div>
+
+<div id="dashboard">
+<h2>Management Dashboard</h2>
+<div class="admin-section">
+<h3>About Section</h3>
+<textarea id="aboutText" rows="4"></textarea>
+<button class="save" onclick="saveAbout()">SAVE ABOUT</button>
+</div>
+<div class="admin-section">
+<h3>Add Service</h3>
+<input id="serviceName" placeholder="Service Name">
+<textarea id="serviceDesc" placeholder="Service Description"></textarea>
+<button class="save" onclick="addService()">ADD SERVICE</button>
+<div id="adminServices"></div>
+</div>
+<div class="admin-section">
+<h3>Gallery Management</h3>
+<input id="photoURL" placeholder="Paste HTTPS image URL">
+<button class="save" onclick="addPhoto()">ADD PHOTO</button>
+<div id="adminPhotos"></div>
+</div>
+<div class="admin-section">
+<h3>WhatsApp / Call Number</h3>
+<input id="phoneNumber" placeholder="91XXXXXXXXXX">
+<button class="save" onclick="savePhone()">SAVE CONTACT</button>
+</div>
+<div class="admin-section">
+<button onclick="logout()" style="background:#a22">LOGOUT</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+const defaultServices=[
+{name:"Bridal Makeup",desc:"An elegant bridal transformation for your unforgettable day."},
+{name:"Hair Styling",desc:"Modern and classic hairstyles crafted for your personality."},
+{name:"Skin Care",desc:"Refresh and nourish your skin with beauty care."},
+{name:"Party Makeup",desc:"Look radiant and confident at every celebration."},
+{name:"Hair Treatments",desc:"Professional hair care for healthy, beautiful hair."},
+{name:"Beauty Services",desc:"A complete luxury beauty experience."}
+];
+
+const defaultPhotos=[
+"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700",
+"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700",
+"https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700",
+"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=700",
+"https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700",
+"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700",
+"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700",
+"https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700",
+"https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700",
+"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700",
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700",
+"https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=700",
+"https://images.unsplash.com/photo-1524502397800-2eeaad7c3fe5?w=700",
+"https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700",
+"https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=700",
+"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700",
+"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=700",
+"https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700",
+"https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=700",
+"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700",
+"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700",
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700",
+"https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700",
+"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700",
+"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700",
+"https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700",
+"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=700",
+"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700",
+"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700",
+"https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700"
+];
+
+function load(k,d){
+try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}
+}
+let services=load("eleganceServices",defaultServices);
+let photos=load("elegancePhotos",defaultPhotos);
+let current=0;
+
+function safe(s){
+return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function render(){
+document.getElementById("serviceGrid").innerHTML=services.map((s,i)=>`
+<div class="service-card">
+<div class="number">${String(i+1).padStart(2,"0")}</div>
+<h3>${safe(s.name)}</h3><p>${safe(s.desc)}</p>
+</div>`).join("");
+
+document.getElementById("galleryGrid").innerHTML=photos.map((p,i)=>`
+<div class="gallery-item" onclick="showPhoto(${i})">
+<img src="${safe(p)}" loading="lazy" alt="Salon gallery">
+<span>Elegance ${String(i+1).padStart(2,"0")}</span>
+</div>`).join("");
+
+document.getElementById("aboutDisplay").textContent=
+localStorage.getItem("eleganceAbout")||
+"Welcome to Elegance Luxury Salon, Etah. A destination where beauty, elegance and personal style come together. Experience a beautiful transformation with our luxury salon experience.";
+
+let phone=localStorage.getItem("elegancePhone")||"919999999999";
+document.getElementById("waButton").href="https://wa.me/"+phone;
+document.getElementById("callButton").href="tel:+"+phone;
+}
+
+function openAdmin(){document.getElementById("adminModal").style.display="flex"}
+function closeAdmin(){document.getElementById("adminModal").style.display="none"}
+
+function login(){
+if(document.getElementById("username").value==="admin"&&document.getElementById("password").value==="1234"){
+document.getElementById("login").style.display="none";
+document.getElementById("dashboard").style.display="block";
+renderAdmin();
+}else document.getElementById("error").textContent="Wrong login details!";
+}
+function logout(){
+document.getElementById("login").style.display="block";
+document.getElementById("dashboard").style.display="none";
+document.getElementById("username").value="";
+document.getElementById("password").value="";
+}
+function renderAdmin(){
+document.getElementById("aboutText").value=localStorage.getItem("eleganceAbout")||document.getElementById("aboutDisplay").textContent;
+document.getElementById("phoneNumber").value=localStorage.getItem("elegancePhone")||"919999999999";
+document.getElementById("adminServices").innerHTML=services.map((s,i)=>`<div class="admin-item">${safe(s.name)}<button onclick="deleteService(${i})">DELETE</button></div>`).join("");
+document.getElementById("adminPhotos").innerHTML=photos.map((p,i)=>`<div class="admin-item">Photo ${i+1}<button onclick="deletePhoto(${i})">DELETE</button></div>`).join("");
+}
+function addService(){
+let n=document.getElementById("serviceName").value.trim();
+let d=document.getElementById("serviceDesc").value.trim();
+if(!n||!d)return alert("Enter service name and description");
+services.push({name:n,desc:d});
+localStorage.setItem("eleganceServices",JSON.stringify(services));
+document.getElementById("serviceName").value="";
+document.getElementById("serviceDesc").value="";
+render();renderAdmin();
+}
+function deleteService(i){
+if(confirm("Delete service?")){
+services.splice(i,1);
+localStorage.setItem("eleganceServices",JSON.stringify(services));
+render();renderAdmin();
+}}
+function addPhoto(){
+let u=document.getElementById("photoURL").value.trim();
+if(!/^https:\/\/\S+/i.test(u))return alert("Enter valid HTTPS image URL");
+photos.push(u);
+localStorage.setItem("elegancePhotos",JSON.stringify(photos));
+document.getElementById("photoURL").value="";
+render();renderAdmin();
+}
+function deletePhoto(i){
+if(confirm("Delete photo?")){
+photos.splice(i,1);
+localStorage.setItem("elegancePhotos",JSON.stringify(photos));
+render();renderAdmin();
+}}
+function saveAbout(){
+let a=document.getElementById("aboutText").value.trim();
+if(!a)return alert("Enter about text");
+localStorage.setItem("eleganceAbout",a);
+render();alert("About updated!");
+}
+function savePhone(){
+let p=document.getElementById("phoneNumber").value.replace(/\D/g,"");
+if(p.length<10||p.length>15)return alert("Enter valid number with country code");
+localStorage.setItem("elegancePhone",p);
+render();alert("Contact updated!");
+}
+function showPhoto(i){
+current=i;
+document.getElementById("lightImage").src=photos[current];
+document.getElementById("lightbox").style.display="flex";
+}
+function closePhoto(){document.getElementById("lightbox").style.display="none"}
+function changePhoto(n){
+if(!photos.length)return;
+current=(current+n+photos.length)%photos.length;
+document.getElementById("lightImage").src=photos[current];
+}
+document.addEventListener("keydown",e=>{
+if(e.key==="Escape"){closePhoto();closeAdmin()}
+if(document.getElementById("lightbox").style.display==="flex"){
+if(e.key==="ArrowRight")changePhoto(1);
+if(e.key==="ArrowLeft")changePhoto(-1);
+}
+});
+document.getElementById("lightbox").addEventListener("click",e=>{
+if(e.target.id==="lightbox")closePhoto();
+});
+
+const themes=[
+["#a5b99a","#18372e","#f7f4ed"],
+["#d5b4a2","#49332d","#faf2ec"],
+["#b4b4cc","#302f50","#f5f3fa"],
+["#c7aa78","#483b28","#faf5e9"],
+["#a8bfc0","#29444a","#f0f6f4"]
+];
+let themeIndex=0;
+setInterval(()=>{
+themeIndex=(themeIndex+1)%themes.length;
+document.documentElement.style.setProperty("--accent",themes[themeIndex][0]);
+document.documentElement.style.setProperty("--dark",themes[themeIndex][1]);
+document.documentElement.style.setProperty("--cream",themes[themeIndex][2]);
+},5000);
+
+const heroImages=[
+"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900",
+"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900",
+"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900",
+"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=900"
+];
+let heroIndex=0;
+setInterval(()=>{
+heroIndex=(heroIndex+1)%heroImages.length;
+document.getElementById("heroMain").src=heroImages[heroIndex];
+},4000);
+
+render();
+</script>
+</body>
+</html>
